@@ -1,0 +1,59 @@
+# Python virtual environments
+.venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS files
+.DS_Store
+
+# Office temporary lock files
+~$*
+
+# Archives
+*.zip
+
+# Logs
+*.log
+
+# Artifacts: ignore by default, re-allow whitelisted valuable outputs
+artifacts/*
+!artifacts/agentguard.pt
+!artifacts/vocabulary.json
+!artifacts/training_result.json
+!artifacts/controlled_security_summary.json
+!artifacts/local_normal_summary.json
+!artifacts/public_loghub_bgl_summary.json
+!artifacts/public_loghub_summary.json
+!artifacts/supplemental_data_report.json
+!artifacts/evaluation/
+
+# Third-party LogHub data is NOT redistributed from this repository:
+# data/downloaded_loghub/ stores raw logs fetched by scripts/download_loghub_data.py
+# data/public/ stores locally converted derived JSONL (contains raw log content)
+data/downloaded_loghub/
+data/public/
+
+# Keep the removed BGL copy out of Git (also covered by *.log)
+data/upload_logs/01_public_bgl_anomaly.log
+
+# The locally generated upload demo samples stay tracked even though *.log is ignored
+!data/upload_logs/02_controlled_security_chain.log
+!data/upload_logs/03_local_normal_snapshot.log
+!data/upload_logs/04_demo_mixed_dataset.log
+
+# Historical competition materials (kept for reference) are NOT part of the public repo
+legacy/
